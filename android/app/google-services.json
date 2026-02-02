@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "742734767135",
+    "project_id": "w4-sit21-08w",
+    "storage_bucket": "w4-sit21-08w.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742734767135:android:17ad069d7b72891b46612a",
+        "android_client_info": {
+          "package_name": "com.example.w4_chutidech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbnuZPpOPBs828cEIdemzhIKMtbzelm04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
