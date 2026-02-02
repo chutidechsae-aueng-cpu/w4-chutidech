@@ -154,7 +154,7 @@ class _MyHomePageState extends State<MyHomePage> {
           // ส่วนแสดงรายการ (Grid)
           Expanded(
             child: StreamBuilder(
-              stream: FirebaseFirestore.instance.collection("snacks").orderBy('timestamp', descending: true).snapshots(),
+              stream: FirebaseFirestore.instance.collection("snacks").snapshots(),
               builder: (context, snapshot) {
                 if (snapshot.connectionState == ConnectionState.waiting) {
                   return const Center(child: CircularProgressIndicator());
